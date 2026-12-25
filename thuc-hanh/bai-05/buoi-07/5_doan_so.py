@@ -1,0 +1,14 @@
+import random
+
+bi_mat = random.randint(1, 20)
+dem = 0
+while True:
+    doan = int(input("Doan so tu 1 den 20: "))
+    dem += 1
+    if doan < bi_mat:
+        print("Nho hon")
+    elif doan > bi_mat:
+        print("Lon hon")
+    else:
+        print("Dung", dem)
+        break
